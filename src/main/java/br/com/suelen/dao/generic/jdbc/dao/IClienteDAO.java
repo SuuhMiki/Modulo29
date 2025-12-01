@@ -1,0 +1,22 @@
+package br.com.suelen.dao.generic.jdbc.dao;
+
+import br.com.suelen.domain.Cliente;
+
+import java.util.List;
+
+/**
+ * @author Suelen
+ * Criado em: 01/12/2025
+ */
+public interface IClienteDAO {
+
+    public Integer cadastrar(Cliente cliente) throws  Exception;
+
+    public Integer atualizar(Cliente cliente)  throws  Exception;
+
+    public Cliente buscar(String codigo) throws Exception;
+
+    public List<Cliente> buscarTodos() throws Exception;
+
+    public Integer excluir(Cliente cliente) throws Exception;
+}
